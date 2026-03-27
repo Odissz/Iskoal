@@ -1,0 +1,79 @@
+body {
+ margin: 0%;
+ background-color: #bdcacc;
+}
+
+header {
+ width: 100%;
+ background-color: #381010;
+ height: 100%;
+ margin: 0%;
+ border-bottom: #bdcacc ;
+ border-bottom-width: 1%;
+ border-bottom-style: solid;
+}
+
+.cim {
+ color: white;
+ font-size: 5vw;
+ margin: 0%;
+ padding: 5%;
+ text-align: center;
+ vertical-align: middle;
+ font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+}
+
+.menu {
+ background-color: #706767;
+ margin: 0%;
+ padding: 1.5%;
+ grid-template-columns: 33% 33% 33%;
+ display: grid;
+ 
+}
+
+.gomb {
+ padding: 4%;
+ background-color: #4a3b3b;
+ width: 85%;
+ text-align: center;
+ margin-left: auto;
+ margin-right: auto;
+ border-style: solid;
+ border-color: #381010 ;
+ border-radius: 10px;
+ color: #ffffff;
+ font-size: 150%;
+font-size: 4vw;
+ 
+}
+
+.test {
+ background-color: white;
+ margin-left: 10%;
+ margin-right: 10%;
+ padding: 1%;
+ margin-top: 3%;
+ font-size: 3vw;
+ border-radius: 3px;
+}
+
+a {
+ text-decoration: none;
+}
+
+.gomb:hover {
+ background-color: #381010;
+}
+
+@media screen and (min-width: 800px) {
+ .gomb {
+  font-size: 1.8vw;
+ }
+ .test {
+  font-size: 1.5vw ;
+ }
+}
+
+
